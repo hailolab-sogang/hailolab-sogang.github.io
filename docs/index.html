@@ -77,6 +77,22 @@
                 
                 <div class="research-item row-item">
                     <div class="title-row">
+                        <h4 class="title">When There Is No Single Right Answer: Do Sycophantic Judgment Changes Persist?</h4>
+                        <template v-for="tagId in item.tags">
+                            <div class="tag" v-if="tagId in tags" :key="tagId" :style="{ backgroundColor: tags[tagId].color }">
+                                [[ tags[tagId].tag ]]
+                            </div>
+                        </template>                    
+                    </div>
+                    <div class="authors">Jaehyun Kim, Joonsuk Park, Hwaran Lee</div>
+                    <div class="booktitle">Arxiv</div>
+                    <div class="link-buttons link-buttons-small">
+                        <p><a href="https://arxiv.org/abs/2612.10749">Preprint</a></p>
+                    </div>
+                </div>
+                
+                <div class="research-item row-item">
+                    <div class="title-row">
                         <h4 class="title">Instruction Quality Matters: Refining Instructions for Effective Preference Learning</h4>
                         <template v-for="tagId in item.tags">
                             <div class="tag" v-if="tagId in tags" :key="tagId" :style="{ backgroundColor: tags[tagId].color }">
@@ -169,22 +185,6 @@
                     <div class="booktitle">ACL, 2025</div>
                     <div class="link-buttons link-buttons-small">
                         <p><a href="https://aclanthology.org/2025.acl-long.657">PDF</a></p>
-                    </div>
-                </div>
-                
-                <div class="research-item row-item">
-                    <div class="title-row">
-                        <h4 class="title">AdvisorQA: Towards Helpful and Harmless Advice-seeking Question Answering with Collective Intelligence</h4>
-                        <template v-for="tagId in item.tags">
-                            <div class="tag" v-if="tagId in tags" :key="tagId" :style="{ backgroundColor: tags[tagId].color }">
-                                [[ tags[tagId].tag ]]
-                            </div>
-                        </template>                    
-                    </div>
-                    <div class="authors">Minbeom Kim, Hwanhee Lee, Joonsuk Park, Hwaran Lee*, Kyomin Jung*</div>
-                    <div class="booktitle">NAACL, 2025</div>
-                    <div class="link-buttons link-buttons-small">
-                        <p><a href="https://aclanthology.org/2025.naacl-long.333/">PDF</a></p>
                     </div>
                 </div>
                 
